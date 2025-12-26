@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Carlos Silva", "role": "Garçom", "diaria": 150, "status": "available" },
+  { "id": 2, "name": "Ana Júlia", "role": "Recepcionista", "diaria": 200, "status": "available" },
+  { "id": 3, "name": "Marcos Paulo", "role": "Segurança", "diaria": 180, "status": "available" },
+  { "id": 4, "name": "Beatriz Lima", "role": "Garçom", "diaria": 150, "status": "available" }
+]
